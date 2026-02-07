@@ -1,0 +1,31 @@
+
+    
+
+.hero {
+        background-image: url(restuarant.png);
+        background-size: cover;
+        background-position: center;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-align: center;
+      }
+      .hero .overlay {
+        background: rgba(0,0,0,0.45);
+        padding: 2rem;
+        border-radius: 8px;
+      }
+      .menu-card img {
+        height: 180px;
+        object-fit: cover;
+      }
+      footer {
+        background: #111;
+        color: #ddd;
+        padding: 1.5rem 0;
+      }
+      .social a { color: #ddd; margin-right: .5rem; }
+
+      
